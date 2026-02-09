@@ -1,0 +1,5 @@
+{
+  "name": "Tay Gauche Sales Dashboard",
+  "description": "Advanced analytics dashboard for info-product sales, featuring UTM tracking, sales timeline, and customer search capabilities.",
+  "requestFramePermissions": []
+}
